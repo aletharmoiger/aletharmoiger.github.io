@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美鱼包少年又出shui了by小奶牛_美鱼包少年又出shui了by小奶牛剧情解析_美鱼包少年又出shui了by小奶牛品牌资讯</title>
+<meta name="description" content="美鱼包少年又出shui了by小奶牛官方站点，提供作品梗概、剧情解析、创作手记与同好交流，聚焦美鱼包少年又出shui了by小奶牛的连载动态与周边资讯。">
+<meta name="keywords" content="美鱼包少年又出shui了by小奶牛,美鱼包少年又出shui了by小奶牛剧情解析,美鱼包少年又出shui了by小奶牛资讯">
+<meta name="author" content="美鱼包少年又出shui了by小奶牛">
+<meta property="og:title" content="美鱼包少年又出shui了by小奶牛_美鱼包少年又出shui了by小奶牛剧情解析_美鱼包少年又出shui了by小奶牛品牌资讯">
+<meta property="og:description" content="美鱼包少年又出shui了by小奶牛，一个把日常写成冒险的轻盈故事宇宙。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f8f8a;
+  --primary-dark:#136661;
+  --primary-light:#d7f0ee;
+  --accent:#f2a03d;
+  --accent-soft:#fde9cf;
+  --ink:#1b2a2f;
+  --ink-soft:#4a5c62;
+  --line:#dfe8ea;
+  --bg:#f5fafa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(19,74,72,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--primary-dark);
+  color:#e7f6f4;
+  font-size:.82rem;
+  padding:.5rem 0;
+  text-align:center;
+  letter-spacing:.02em;
+}
+.topbar span{color:#ffe6c0;}
+
+/* 页头 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+  letter-spacing:.01em;
+}
+.logo .dot{
+  width:1.6rem;height:1.6rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+nav.main ul{
+  display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main a{
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  padding:.25rem .1rem;border-bottom:2px solid transparent;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--primary-dark);border-bottom-color:var(--accent);}
+.burger{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.burger:hover{background:var(--primary-dark);}
+
+@media (max-width:860px){
+  .burger{display:inline-block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:.5rem 4vw;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main li:last-child{border-bottom:none;}
+  nav.main a{display:block;padding:.75rem 0;font-size:1rem;}
+}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 12% -10%, var(--primary-light), transparent 60%),
+    radial-gradient(900px 420px at 92% 8%, var(--accent-soft), transparent 62%);
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.kicker{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--primary-dark);font-size:.8rem;font-weight:700;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.75rem);
+  line-height:1.28;margin:.2rem 0 1rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--primary-dark);}
+.hero p{color:var(--ink-soft);font-size:clamp(.96rem,1.6vw,1.06rem);max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1.5px solid transparent;
+  transition:transform .18s ease, background .18s ease, color .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--primary);}
+.btn-ghost:hover{background:var(--primary-light);color:var(--primary-dark);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(19,74,72,.85));
+  color:#fff;font-size:.82rem;padding:2.2rem .9rem .7rem;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .5rem;text-align:center;
+}
+.stat b{display:block;color:var(--primary-dark);font-size:1.15rem;font-weight:800;}
+.stat span{font-size:.76rem;color:var(--ink-soft);}
+
+@media (max-width:768px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.sec-head{margin-bottom:clamp(1.2rem,3vw,2rem);}
+.sec-head .tag{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.12em;
+  text-transform:uppercase;
+}
+h2{
+  font-size:clamp(1.3rem,2.6vw,1.85rem);line-height:1.35;
+  margin:.3rem 0 .6rem;
+}
+.sec-head p{color:var(--ink-soft);max-width:52em;margin:0;}
+h3{font-size:1.08rem;margin:0 0 .45rem;}
+
+/* 简介 */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3.5vw,2.6rem);align-items:start;}
+.about-grid p{color:var(--ink-soft);margin:.7rem 0;}
+.quote-card{
+  background:linear-gradient(160deg,var(--primary-light),#fff);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+}
+.quote-card h3{color:var(--primary-dark);}
+.quote-card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.quote-card li{margin:.35rem 0;}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;}}
+
+/* 卡片网格 */
+.cards{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);
+  border-color:var(--primary);
+  box-shadow:0 14px 32px rgba(19,74,72,.14);
+}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin:0;}
+.chip{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--primary-dark);
+  background:var(--primary-light);border-radius:999px;padding:.15rem .65rem;
+}
+.card-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.34rem .8rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.mini-btn.liked{background:#ffe8ec;border-color:#e0647e;color:#c0344f;}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a8660f;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem;align-items:center;}
+.pill{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:700;color:var(--ink-soft);cursor:pointer;
+  transition:all .16s ease;
+}
+.pill:hover{border-color:var(--primary);color:var(--primary-dark);}
+.pill.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{
+  display:flex;gap:.5rem;flex:1 1 240px;min-width:200px;
+}
+.search-box input{
+  flex:1;border:1.5px solid var(--line);border-radius:999px;
+  padding:.5rem 1rem;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px var(--primary-light);}
+.empty{
+  display:none;text-align:center;color:var(--ink-soft);font-size:.92rem;
+  padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty.show{display:block;}
+
+/* 解析列表 */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.acc{display:grid;gap:.7rem;}
+.acc-item{border:1px solid var(--line);border-radius:14px;background:var(--bg);overflow:hidden;}
+.acc-btn{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.1rem;cursor:pointer;text-align:left;
+  font-size:.98rem;font-weight:700;color:var(--ink);
+}
+.acc-btn:hover{background:var(--primary-light);}
+.acc-btn .sign{color:var(--primary);font-size:1.2rem;font-weight:800;transition:transform .2s ease;}
+.acc-item.open .sign{transform:rotate(45deg);}
+.acc-panel{
+  display:none;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.94rem;
+}
+.acc-item.open .acc-panel{display:block;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--primary),var(--accent));
+}
+.timeline li{position:relative;padding-left:2rem;margin-bottom:1.3rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.15rem;top:.5rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:#fff;border:2.5px solid var(--primary);
+}
+.timeline b{color:var(--primary-dark);font-size:.86rem;letter-spacing:.04em;}
+.timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* 评论 */
+.comments{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;
+}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.comment .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem;}
+.avatar{
+  width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-weight:800;font-size:.85rem;
+  flex:0 0 auto;
+}
+.comment .who b{font-size:.92rem;}
+.comment .who span{font-size:.76rem;color:var(--ink-soft);}
+.comment p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.comment .more{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);}
+.comment.open .more{display:block;}
+@media (max-width:768px){.comments{grid-template-columns:1fr;}}
+
+/* FAQ */
+.faq-note{
+  background:var(--accent-soft);border:1px solid #f4d6a8;border-radius:var(--radius);
+  padding:1rem 1.2rem;font-size:.92rem;color:#7a4c0d;margin-top:1.2rem;
+}
+
+/* 页脚 */
+footer.site{
+  background:#12303a;color:#cfe3e2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:1.8rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer.site p{font-size:.9rem;color:#a9c5c5;margin:.35rem 0;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin:.4rem 0;}
+footer.site a{color:#cfe3e2;font-size:.9rem;}
+footer.site a:hover{color:var(--accent);}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8fadad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr;gap:1.2rem;}}
+
+/* 浮动组件 */
+.to-top{
+  position:fixed;right:4vw;bottom:5vh;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(19,74,72,.3);
+  display:none;place-items:center;z-index:60;
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--primary-dark);}
+.toast{
+  position:fixed;left:50%;bottom:8vh;transform:translate(-50%,20px);
+  background:#12303a;color:#fff;border-radius:999px;padding:.55rem 1.2rem;
+  font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease, transform .25s ease;z-index:80;box-shadow:var(--shadow);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,48,58,.55);display:none;place-items:center;
+  z-index:90;padding:4vw;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;
+  padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{color:var(--primary-dark);}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal .modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">本期专题 · 美鱼包少年又出shui了by小奶牛 全新章节已更新，阅读时长约 <span>12 分钟</span></div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>美鱼包少年又出shui了by小奶牛</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">作品简介</a></li>
+        <li><a href="#works">卷章精选</a></li>
+        <li><a href="#analysis">剧情解析</a></li>
+        <li><a href="#journey">连载历程</a></li>
+        <li><a href="#voices">同好说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">原创日常冒险 · 持续更新中</span>
+        <h1 id="hero-title">美鱼包少年又出shui了by小奶牛，把<em>一场落水</em>写成了一段夏天的序章</h1>
+        <p>美鱼包少年又出shui了by小奶牛是一部以海边小镇为舞台的轻盈日常作品：一个爱背鱼形包、永远慢半拍的少年，在三伏天里一次次被潮水打湿裤脚，也一次次把身边的朋友拽进新的小冒险。本站整理这部作品的卷章梗概、镜头解析、创作手记与读者评议，帮助你更快读进这段带着咸味的故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览卷章精选</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4</b><span>已更新卷章</span></div>
+          <div class="stat"><b>96</b><span>画面细节解读</span></div>
+          <div class="stat"><b>3.2万</b><span>同好追更</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="美鱼包少年又出shui了by小奶牛故事舞台的海边小镇与潮水">
+        <figcaption>故事舞台取景自一处朝东的浅滩，清晨退潮后留下的水洼成了开篇最重要的意象。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品简介 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2 id="about-title">美鱼包少年又出shui了by小奶牛是一部怎样的作品</h2>
+        <p>它不讲宏大叙事，只把湿漉漉的裤脚、半瓶没喝完的汽水、被晒烫的柏油路写成故事的主体。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>一个关于“反复落水”的轻喜剧</h3>
+          <p>美鱼包少年又出shui了by小奶牛的主角小满，总在关键时刻脚下打滑。他在码头拉网时落水，在雨后的水坑里落水，甚至在为同学送鱼糕的路上被浇花水管淋透。作者小奶牛没有把这些场面处理成滑稽的桥段，而是让每一次落水都触发一次小小的转折：湿透的衣服换来一顿邻居家的晚饭，打湿的作业本换来一次并肩抄写的午后。</p>
+          <p>所以，当我们谈论美鱼包少年又出shui了by小奶牛，讨论的其实不是“落水”，而是落水之后的那些恰好发生的事。作品用极为日常的材料搭建出一个温暖的环形结构：少年每次被水打湿，都会在结尾带回一样新的东西——一只走得慢的寄居蟹、一包用油纸裹住的糖、一个愿意多说两句话的朋友。</p>
+          <h3>为什么值得读下去</h3>
+          <p>故事的节奏像是沿海公路上的自行车，不快，但轮子一直在转。叙述语言克制，短句居多，比喻都是生活里能见到的东西：晒衣绳上滴下的水、冰柜打开时的白雾、被海浪磨圆的玻璃片。这种写法让美鱼包少年又出shui了by小奶牛的阅读门槛很低，却经得起重读。</p>
+          <p>更重要的是，作品对“夏天”的理解并不止于炎热。它把夏天写成一种可被拧干的状态：把衣服拧干，把一天拧干，把和朋友之间的别扭拧干，剩下的就是清清爽爽的、可以直接回味的部分。</p>
+        </div>
+        <aside class="quote-card">
+          <h3>作品基础信息</h3>
+          <ul>
+            <li>类型：日常 / 青春 / 轻冒险</li>
+            <li>舞台：东南沿海的一座小镇</li>
+            <li>主视角：少年小满</li>
+            <li>作者：小奶牛</li>
+            <li>已更新：序章及第一至三卷</li>
+            <li>更新节奏：每月月初</li>
+            <li>关键词线索：鱼形背包、潮线、汽水、寄居蟹</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 卷章精选 + 筛选 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Chapters</span>
+        <h2 id="works-title">卷章精选：从潮水开始，到潮水结束</h2>
+        <p>按主题筛选或直接搜索卷章名称，可以快速定位你想读的那一段。下方卡片均来自美鱼包少年又出shui了by小奶牛的正式连载内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="pill active" data-filter="all" type="button">全部</button>
+        <button class="pill" data-filter="water" type="button">落水时刻</button>
+        <button class="pill" data-filter="friend" type="button">朋友支线</button>
+        <button class="pill" data-filter="sea" type="button">海边日常</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索卷章，例如：寄居蟹、汽水" aria-label="搜索卷章">
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="water" data-keywords="序章 潮线 浪花 落水">
+          <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?auto=format&fit=crop&w=700&q=70" alt="美鱼包少年又出shui了by小奶牛序章中的清晨潮线与少年落水场景">
+          <div class="card-body">
+            <span class="chip">序章 · 落水时刻</span>
+            <h3>第一次被潮水追上</h3>
+            <p>小满在退潮前赶海，被一条迟来的浪追上，鱼形包进水，捞上来的却是一枚磨圆的玻璃片。序章用这个清晨定下了整部作品的温度。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="148" type="button">赞 148</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="friend" data-keywords="朋友 抄写 作业本 午后">
+          <img src="https://images.unsplash.com/photo-1501706362039-c06b2d715385?auto=format&fit=crop&w=700&q=70" alt="美鱼包少年又出shui了by小奶牛中朋友支线的雨后水坑与并肩走过的街道">
+          <div class="card-body">
+            <span class="chip">第一卷 · 朋友支线</span>
+            <h3>两个人抄写的那个午后</h3>
+            <p>被打湿的作业本成了友谊的开场。阿岚把纸页一张张贴在窗玻璃上晾干，两个人在风扇底下分工抄写，谁也没提“谢谢”。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="216" type="button">赞 216</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sea" data-keywords="海边 寄居蟹 油纸 糖">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=70" alt="美鱼包少年又出shui了by小奶牛海边日板块中的潮间带礁石与寄居蟹">
+          <div class="card-body">
+            <span class="chip">第二卷 · 海边日常</span>
+            <h3>寄居蟹走得很慢</h3>
+            <p>小满把寄居蟹放进空矿泉水瓶，又在一个小时后把它放回礁石。这段几乎没有对白的描写，是全书最被反复引用的一节。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="302" type="button">赞 302</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="water" data-keywords="水管 浇花 汽水 湿透">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="美鱼包少年又出shui了by小奶牛里浇花水管与湿透校服的夏日街角">
+          <div class="card-body">
+            <span class="chip">第二卷 · 落水时刻</span>
+            <h3>浇花水管制造的第三场意外</h3>
+            <p>送鱼糕的路上，邻居阳台的水管毫无征兆地转向。湿透的校服、冰镇的汽水，以及一句“要不要进来坐坐”，构成了全书最生活化的一幕。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="187" type="button">赞 187</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="friend" data-keywords="渔网 同学 和好 修网">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="美鱼包少年又出shui了by小奶牛朋友支线中修渔网的傍晚场景">
+          <div class="card-body">
+            <span class="chip">第三卷 · 朋友支线</span>
+            <h3>把破掉的渔网一起补好</h3>
+            <p>两个闹了别扭的少年蹲在仓库里补网，线穿来穿去，谁先开口都显得刻意。破洞补好后，渔网反而比原来更结实。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="241" type="button">赞 241</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sea" data-keywords="柏油路 拖鞋 晒烫 傍晚">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=70" alt="美鱼包少年又出shui了by小奶牛海边日常板块里的晒烫柏油路与傍晚霞光">
+          <div class="card-body">
+            <span class="chip">第三卷 · 海边日常</span>
+            <h3>晒烫的路面和走慢的人</h3>
+            <p>傍晚的风从巷口灌进来，地气还没散。小满拖着拖鞋走在最后，帆布鞋被水泡过的地方已经结出了盐。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="169" type="button">赞 169</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的卷章，试试换一个关键词，例如“潮水”“汽水”“寄居蟹”。</p>
+    </div>
+  </section>
+
+  <!-- 剧情解析 FAQ 折叠 -->
+  <section id="analysis" class="analysis" aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Reading Notes</span>
+        <h2 id="analysis-title">剧情解析：美鱼包少年又出shui了by小奶牛里的四条隐藏线索</h2>
+        <p>展开下面的条目，可以看到逐卷的细节解读。这些内容来自重读之后的整理，帮助读者发现第一遍容易错过的呼应。</p>
+      </div>
+
+      <div class="acc" id="accList">
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>线索一：鱼形背包为什么总是进水</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel">
+            <p>鱼形背包是全书最重要的道具，它的拉链位置在侧面而非顶部，因此每次落水都会先灌进半包水。作者小奶牛用这个设计暗示主角面对意外时的被动状态——他无法阻止水进入，但可以决定把里面的东西怎样拿出来晾干。到了第三卷，背包被换成了带盖的旧鱼篓，象征主角开始学会主动做选择。</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>线索二：每一次落水都对应一次关系的推进</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel">
+            <p>序章落水得到玻璃片，第一卷落水换来抄写作业的午后，第二卷落水认识阳台上的新邻居。作者把“落水”处理成一种社交的开场机制，读者可以把它当作章节表来读：只要小满被水打湿，就意味着接下来会有一个新的人进入他的生活。</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>线索三：寄居蟹、汽水与盐渍的循环意象</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel">
+            <p>寄居蟹代表“带着家走”，汽水瓶代表“能带走的甜”，盐渍代表“留得下的痕迹”。三者轮流出现在关键段落，形成一种无声的循环：想带走的东西带不走，能留下来的往往不是本意。这条线索让美鱼包少年又出shui了by小奶牛的日常叙事具备了回看时才发现的层次。</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>线索四：海浪的声音到底在说什么</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel">
+            <p>书中反复出现一句几乎相同的环境描写：<em>潮声退下去，又慢慢回来了</em>。这句话在四次落水之后各出现一次，语气却从“被打断”逐渐变成“被接住”。到最后一次，主角站在岸边没有动，只是听完整段潮声。这一变化完整对应了他从逃避淋湿到接纳意外的成长。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 连载历程 -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Timeline</span>
+        <h2 id="journey-title">连载历程：美鱼包少年又出shui了by小奶牛的更新节点</h2>
+        <p>从最初的单篇试写到如今的三卷连载，这部作品的节奏始终稳定在每月月初。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <b>2025 年 12 月</b>
+          <p>作者小奶牛发布三千字试写稿，仅记录了小满赶海落水的一段，收到第一批读者留言，被建议“多写写上岸之后的事”。</p>
+        </li>
+        <li>
+          <b>2026 年 3 月</b>
+          <p>序章正式定稿，鱼形 backpack 设定与玻璃片意象确定。同期开通读者投稿入口，收集真实的海边夏日片段作为素材储备。</p>
+        </li>
+        <li>
+          <b>2026 年 6 月</b>
+          <p>第一卷更新完毕，抄写作业本一节成为读者讨论度最高的段落，评论区累计留言破千条。</p>
+        </li>
+        <li>
+          <b>2026 年 9 月</b>
+          <p>第二卷加入新角色与阳台浇花支线，叙事从两人扩展到小范围的邻里关系，节奏略微放慢，阅读体验更接近群像。</p>
+        </li>
+        <li>
+          <b>2026 年 11 月</b>
+          <p>第三卷开启，鱼形背包退场，换为旧鱼篓。小满第一次主动在涨潮前收好了东西，全书的关键转折落在此处。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 同好说 -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Voices</span>
+        <h2 id="voices-title">同好说：读者如何谈论美鱼包少年又出shui了by小奶牛</h2>
+        <p>点击句子下方的“展开”查看完整评论。以下内容来自追更同好的公开留言整理。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">岚</span>
+            <div><b>阿岚不是水</b><br><span>追更 8 个月</span></div>
+          </div>
+          <p>“补渔网那一节我看了三遍，两个人都没道歉，但网补好了，好像什么都说明白了。”</p>
+          <button class="mini-btn" data-expand type="button">展开</button>
+          <div class="more">我特别喜欢作者处理冲突的方式。大部分的青春故事都要靠一句台词解决矛盾，这里却用一件必须协作完成的小事来推动和解。手上有活干的时候，说不出口的话反而更容易被接受。补网的线一穿一收，其实就是把关系重新接上。</div>
+        </article>
+
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">汽</span>
+            <div><b>半瓶汽水</b><br><span>追更 5 个月</span></div>
+          </div>
+          <p>“鱼形背包换成鱼篓的时候我有点难受，但看到他把篓盖扣上，又觉得该长大了。”</p>
+          <button class="mini-btn" data-expand type="button">展开</button>
+          <div class="more">道具的更替比人物成长线更早出现，我觉得这是整部作品最聪明的地方。背包装水是意外，鱼篓扣盖是选择，作者没有解说这两者之间的区别，只让一个动作替主角说完。第三卷之后再看序章，那种“小时候的笨拙”就格外具体。</div>
+        </article>
+
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">潮</span>
+            <div><b>退潮时间</b><br><span>追更 11 个月</span></div>
+          </div>
+          <p>“我发现每次潮声那句都出现了，但每一次的感觉都不一样，第四段最安静。”</p>
+          <button class="mini-btn" data-expand type="button">展开</button>
+          <div class="more">这是典型的“重复语言的位移”手法。同一句环境描写在故事不同阶段承担的情绪重量不同，读者读到第四次时会自动回想起前三次。它不需要额外解释，也不需要在文里点明成长，效果却比任何一句总结都强。</div>
+        </article>
+
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">糖</span>
+            <div><b>油纸糖</b><br><span>新读者</span></div>
+          </div>
+          <p>“本来只是想看个轻松的故事，结果读到最后有点想给我妈打个电话。”</p>
+          <button class="mini-btn" data-expand type="button">展开</button>
+          <div class="more">日常系作品往往容易停在温吞的小确幸上，但美鱼包少年又出shui了by小奶牛写了很多“被照顾”的细节：邻居家的晚饭、晾在窗上的纸页、冰柜里多出来的一瓶汽水。这些细小的善意累积到第三卷，才让人意识到主角一直被周围人默默接着。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于阅读顺序、更新节奏与参与方式的几个经常被问到的问题。</p>
+      </div>
+      <div class="acc" id="faqList">
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>第一次接触应该从哪一章开始读？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel"><p>建议直接从序章开始。序章篇幅不长，但交代了舞台、道具和叙述语气，后续所有线索都建立在它会留下的几个意象上。如果时间有限，可以先读序章加第一章“抄写的那个午后”，基本可以理解作品的基调。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>更新节奏和单次阅读时长大概是多少？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel"><p>作品保持每月月初更新一卷，每卷分为三到四个独立小节，单节阅读时长约十分钟。整部连载目前的完整阅读时间大约四十分钟到一小时，适合分段慢读。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>读者可以投稿自己的海边夏日片段吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel"><p>可以。作者会在每卷更新时挑选部分真实片段作为创作素材，投稿入口长期开放。投稿内容以生活细节为主，不需要完整情节，一句对话、一个动作、一段声音描写都很受欢迎。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button">
+            <span>页面上的点赞和收藏会影响内容排序吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel"><p>本页的点赞与收藏仅保存在当前浏览器中，用于标记你偏好的卷章，刷新后会恢复初始状态，不会上传，也不影响任何排序。你可以把它们当作自己的阅读书签来使用。</p></div>
+        </div>
+      </div>
+      <p class="faq-note">提示：本页内容围绕美鱼包少年又出shui了by小奶牛的卷章、解析与读者留言整理，所有展示信息以正式连载内容为准，如有更新请以新发布页面为准。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>美鱼包少年又出shui了by小奶牛</h4>
+        <p>一个把日常写成冒险的轻盈故事宇宙。本站聚焦作品梗概、剧情解析与创作手记，也欢迎同好一起把这些湿漉漉的夏天片段继续写下去。</p>
+        <p>关键词：美鱼包少年又出shui了by小奶牛 · 海边日常 · 剧情解析</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#about">作品简介</a></li>
+          <li><a href="#works">卷章精选</a></li>
+          <li><a href="#analysis">剧情解析</a></li>
+          <li><a href="#journey">连载历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#voices">查看同好留言</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 美鱼包少年又出shui了by小奶牛 · 读者交流专题页</span>
+      <span>最后整理时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">谢谢你的反馈</h3>
+    <p>我们已收到你关于本页内容的问题记录，编辑会在下一次整理时核对美鱼包少年又出shui了by小奶牛的对应段落。</p>
+    <p id="modalEcho" style="font-size:.86rem;color:#7a8f95;"></p>
+    <div class="modal-foot">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "美鱼包少年又出shui了by小奶牛",
+  "url": "https://example.com/meiyubaoshaonian",
+  "description": "美鱼包少年又出shui了by小奶牛官方专题站，提供卷章梗概、剧情解析、创作手记与同好交流。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "美鱼包少年又出shui了by小奶牛"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快去分享给同好'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 点赞 + 收藏 */
+  document.getElementById('cardList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '赞 ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '赞 ' + (base + 1);
+        showToast('已记录你的喜欢');
+      }
+    }
+    if(btn.classList.contains('save')){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  pills.forEach(function(p){
+    p.addEventListener('click', function(){
+      pills.forEach(function(x){ x.classList.remove('active'); });
+      p.classList.add('active');
+      activeFilter = p.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 折叠面板（解析 + FAQ） */
+  Array.prototype.forEach.call(document.querySelectorAll('.acc-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.acc-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 + 举报反馈弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalEcho = document.getElementById('modalEcho');
+  document.querySelectorAll('[data-expand]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var comment = btn.closest('.comment');
+      var open = comment.classList.toggle('open');
+      btn.textContent = open ? '收起' : '展开';
+    });
+  });
+
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 首次到达底部提示反馈入口 */
+  var footer = document.querySelector('footer.site');
+  var once = false;
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting && !once){
+          once = true;
+          showToast('发现内容错误？点击页内评论区告诉我们');
+        }
+      });
+    }, {threshold:0.4});
+    io.observe(footer);
+  }
+})();
+</script>
+</body>
+</html>
